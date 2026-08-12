@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RapiTec | Servicio Técnico de Línea Blanca Urgente a Domicilio</title>
+    <meta name="description" content="Servicio técnico profesional de línea blanca. Reparación rápida a domicilio de refrigeradoras, lavadoras, cocinas y microondas en Guayaquil con RapiTec.">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header>
+        <div class="logo">⚡ RapiTec</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#proceso">¿Cómo Trabajamos?</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL / HÉROE -->
+    <section id="inicio" class="heroe">
+        <h1>Reparación Especializada de Línea Blanca</h1>
+        <p>¿Tu electrodoméstico dejó de funcionar? En RapiTec te ofrecemos soluciones rápidas y definitivas con repuestos originales de fábrica y técnicos certificados en tu hogar.</p>
+        <div class="botones-accion">
+            <!-- REEMPLAZA EL NÚMERO ABAJO CON TU WHATSAPP REAL (CON CÓDIGO DE PAÍS) -->
+            <a href="https://wa.me" class="btn-whatsapp" target="_blank">💬 Agendar Visita por WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS CLAVE -->
+    <section class="beneficios-contenedor">
+        <div class="beneficio-tarjeta">
+            <span class="icono">⚡</span>
+            <h3>Atención Inmediata</h3>
+            <p>Agendamos tu visita técnica el mismo día de tu llamada.</p>
+        </div>
+        <div class="beneficio-tarjeta">
+            <span class="icono">👨‍🔧</span>
+            <h3>Técnicos Certificados</h3>
+            <p>Especialistas capacitados en tecnología de línea blanca multimarcas.</p>
+        </div>
+        <div class="beneficio-tarjeta">
+            <span class="icono">🛡️</span>
+            <h3>Garantía por Escrito</h3>
+            <p>Todas nuestras reparaciones incluyen respaldo oficial firmado.</p>
+        </div>
+    </section>
+
+    <!-- CUADRÍCULA DE SERVICIOS CON FOTOS -->
+    <main id="servicios">
+        <h2 class="titulo-seccion">Especialistas en Línea Blanca</h2>
+        <p class="subtitulo-seccion">Reparamos de inmediato cualquier falla mecánica o electrónica.</p>
+        
+        <div class="servicios-grid">
+            <!-- Servicio 1 -->
+            <div class="tarjeta-servicio">
+                <img src="https://unsplash.com" alt="Reparación de Refrigeradoras" class="foto-servicio">
+                <div class="tarjeta-contenido">
+                    <h3>❄️ Refrigeradoras y Neveras</h3>
+                    <p>Reparamos sistemas No-Frost, cambio de motores, tarjetas lógicas, fugas y cargas de gas ecológico.</p>
+                </div>
+            </div>
+            <!-- Servicio 2 -->
+            <div class="tarjeta-servicio">
+                <img src="https://unsplash.com" alt="Servicio de Lavadoras" class="foto-servicio">
+                <div class="tarjeta-contenido">
+                    <h3>🧺 Lavadoras y Secadoras</h3>
+                    <p>Solución a fallas de centrifugado, bombas de agua rotas, transmisiones desgastadas y ruidos molestos.</p>
+                </div>
+            </div>
+            <!-- Servicio 3 -->
+            <div class="tarjeta-servicio">
+                <img src="https://unsplash.com" alt="Mantenimiento de Cocinas" class="foto-servicio">
+                <div class="tarjeta-contenido">
+                    <h3>🔥 Cocinas, Hornos y Encimeras</h3>
+                    <p>Calibración de quemadores, corrección de fugas de gas, cambio de bujías y termostatos averiados.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN DETALLADA DEL PROCESO -->
+        <section id="proceso" class="proceso-seccion">
+            <h2>Nuestra Cobertura y Marcas</h2>
+            <div class="proceso-columnas">
+                <div class="proceso-bloque">
+                    <h4>📍 Cobertura Local</h4>
+                    <p>Llegamos de manera rápida a todo Guayaquil, Samborondón y Daule.</p>
+                </div>
+                <div class="proceso-bloque">
+                    <h4>🛠️ Marcas que Atendemos</h4>
+                    <p>Expertos en: Samsung, LG, Whirlpool, Mabe, Electrolux, General Electric, Frigidaire y Bosch.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO SEGURO -->
+        <section id="contacto" class="seccion-contacto">
+            <h2>Solicitar Cotización Inmediata</h2>
+            <p>Completa el formulario para que un técnico especialista coordine la visita a tu domicilio.</p>
+            <form id="formularioRapiTec">
+                <input type="text" id="nombre" placeholder="Tu Nombre Completo" required>
+                <input type="tel" id="telefono" placeholder="Tu Teléfono de Contacto" required>
+                <select id="servicio-tipo" required>
+                    <option value="">¿Qué artefacto necesita revisión?</option>
+                    <option value="Refrigeradora">Refrigeradora / Nevera</option>
+                    <option value="Lavadora">Lavadora o Secadora</option>
+                    <option value="Cocina">Cocina u Horno</option>
+                </select>
+                <textarea id="detalles" placeholder="Describe brevemente el problema (ej: No congela, no enciende, bota agua)..." required></textarea>
+                <button type="submit">Enviar Solicitud Técnica</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Copyright © 2026 <strong>RapiTec Servicio Técnico</strong> | Expertos en Línea Blanca</p>
+        <p class="seguridad-texto">🔒 Conexión Cifrada SSL - Seguridad y Rapidez Garantizada</p>
+    </footer>
+
+</body>
+</html>
+
